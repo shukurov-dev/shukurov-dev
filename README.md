@@ -22,7 +22,7 @@ At IT TIME AKADEMIYA, I practiced configuring computers and troubleshooting soft
 ## Skills
 
 - **Networking** — IP addressing, router and switch configuration, Wireshark
-- **Development** — Dart, Flutter, JavaScript, Git and GitHub
+- **Development** — Dart, Flutter, JavaScript, Git and GitHub, Python, C++, C#, 
 - **Databases** — MySQL and PostgreSQL
 - **Multimedia** — Unity and Figma
 
