@@ -1,16 +1,34 @@
-## Hi there 👋
+# Rustam Shukurov
 
-<!--
-**shukurov-dev/shukurov-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer networking · IT support · Flutter development**
 
-Here are some ideas to get you started:
+I’m a computer engineering graduate from Tashkent University of Information Technologies. I enjoy tracing connectivity problems and building small tools that make everyday tasks easier.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’ve built
+
+**Telegram video bot** · JavaScript, Cloudflare Workers, Workers KV
+
+Users enter a code to receive a video. I built an admin panel for broadcasting messages and added a limit on incorrect attempts. The bot runs on Cloudflare Workers and uses KV to look up videos by code.
+
+## Hands-on experience
+
+| Role | Organization | Dates |
+| --- | --- | --- |
+| IT Intern | IT TIME AKADEMIYA, Tashkent | Feb – Apr 2026 |
+| Network Administration Intern | Uztelecom, Samarkand | Jul – Aug 2025 |
+
+At IT TIME AKADEMIYA, I practiced configuring computers and troubleshooting software issues. At Uztelecom, I worked on network setup and diagnosing connectivity problems.
+
+## Skills
+
+- **Networking** — IP addressing, router and switch configuration, Wireshark
+- **Development** — Dart, Flutter, JavaScript, Git and GitHub
+- **Databases** — MySQL and PostgreSQL
+- **Multimedia** — Unity and Figma
+
+## Education
+
+**Tashkent University of Information Technologies named after Muhammad al-Khwarizmi**  
+Bachelor’s degree in Computer Engineering, specializing in Multimedia Technologies · 2022–2026
+
+Network Administration course · April 2025
