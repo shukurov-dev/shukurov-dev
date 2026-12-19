@@ -35,9 +35,3 @@ Botni **JavaScript** tilida yozib, **Cloudflare Workers**’ga joyladim. Kod va 
 Kompyuter injiniringi fakulteti, Multimedia texnologiyalari yo‘nalishi · Bakalavr · 2022–2026
 
 Tarmoq administratorligi kursi · 2025-yil aprel
-
-### GitHub statistikasi
-
-2026-yil 19-dekabr holatiga ko‘ra, [2 ta ochiq repozitoriy](https://github.com/shukurov-dev?tab=repositories) va ularning asosiy tarmoqlarida jami 5 ta commit.
-
-[Faollik taqvimi](https://github.com/shukurov-dev#year-list-container)

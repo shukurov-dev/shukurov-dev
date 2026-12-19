@@ -37,9 +37,3 @@ At IT TIME AKADEMIYA, I practiced configuring computers and troubleshooting soft
 Bachelor’s degree in Computer Engineering, specializing in Multimedia Technologies · 2022–2026
 
 Network Administration course · April 2025
-
-## GitHub statistics
-
-As of 19 December 2026, I have [2 public repositories](https://github.com/shukurov-dev?tab=repositories) with 5 commits across their default branches.
-
-[Contribution calendar](https://github.com/shukurov-dev#year-list-container)
