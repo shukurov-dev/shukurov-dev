@@ -4,13 +4,7 @@
 
 ## Tarmoq boshqaruvi va IT yordami
 
-Men Rustam Shukurov, TATUning kompyuter injiniringi yo‘nalishi bitiruvchisiman. Tarmoqdagi ulanish muammolarini aniqlash, kompyuterlarni sozlash va takroriy ishlarni avtomatlashtirish bilan shug‘ullanaman. Flutter va Dart yordamida mobil ilovalar ham yarataman.
-
-### Telegram orqali video yuboruvchi bot
-
-Foydalanuvchi kod yuboradi, bot esa shu kodga mos videoni topib jo‘natadi. Administrator bir vaqtning o‘zida barcha obunachilarga xabar yubora oladi. Noto‘g‘ri kodni qayta-qayta kiritishga cheklov qo‘ydim.
-
-Botni **JavaScript** tilida yozib, **Cloudflare Workers**’ga joyladim. Kod va video identifikatorlarini **Workers KV**’da saqlayman.
+Tarmoqdagi ulanish muammolarini aniqlayman, Windows kompyuterlarini sozlayman va takroriy ishlarni avtomatlashtiraman. Amaliyot davomida **Uztelecom**da tarmoq ulanishlarini tekshirdim, **IT TIME AKADEMIYA**da esa dasturiy nosozliklarni aniqladim.
 
 ### Amaliyot
 
@@ -19,9 +13,25 @@ Botni **JavaScript** tilida yozib, **Cloudflare Workers**’ga joyladim. Kod va 
 | **IT TIME AKADEMIYA** · Toshkent<br>2026-yil fevral–aprel | IT amaliyotchisi sifatida kompyuterlarni sozladim va dasturiy ta’minotdagi nosozliklarni aniqladim. |
 | **Uztelecom** · Samarqand<br>2025-yil iyul–avgust | Tarmoq administratori amaliyotchisi sifatida tarmoqni sozlash va ulanish muammolarini aniqlashda qatnashdim. |
 
-### Texnik ko‘nikmalar
+### Amaliy misol · Windows’da tarmoq diagnostikasi
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flutter/flutter-original.svg" width="32" height="32" alt="flutter"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dart/dart-original.svg" width="32" height="32" alt="dart"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="32" height="32" alt="javascript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="32" height="32" alt="python"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" width="32" height="32" alt="C++"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" width="32" height="32" alt="C#"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" width="32" height="32" alt="mysql"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="postgresql"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="32" height="32" alt="git"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" width="32" height="32" alt="figma">
+**Kompyuter Wi-Fi’ga ulangan, lekin saytlar ochilmayapti.** Avval shu tarmoqdagi boshqa qurilmalarda ham muammo bor-yo‘qligini tekshiraman.
+
+<details>
+<summary>Muammo sababini qanday aniqlayman?</summary>
+
+1. `ipconfig /all` buyrug‘i orqali faol adapterning IPv4 manzili, tarmoq niqobi, asosiy shlyuzi va DNS serverlarini tekshiraman.
+2. Agar DHCP yoqilgan kompyuter o‘ziga `169.254.x.x` manzilini bergan bo‘lsa, DHCP serveri bilan aloqani tekshiraman va `ipconfig /renew` orqali qayta manzil so‘rayman.
+3. Sozlamalar to‘g‘ri bo‘lsa, avval shlyuzga, keyin tashqi IP manzilga `ping` yuboraman. Ayrim qurilmalar ICMP so‘rovlarini bloklaydi, shuning uchun javob kelmasa, qo‘shimcha tekshiruv o‘tkazaman.
+4. Tashqi IP manzildan javob kelsa, `nslookup example.com` orqali DNS domen nomini IP manzilga aylantira olayotganini tekshiraman. Muammo bartaraf etilgach, avval ochilmagan saytni qayta ochib ko‘raman.
+
+</details>
+
+### Loyiha · Telegram orqali video yuboruvchi bot
+
+**JavaScript**da foydalanuvchi kiritgan kodga mos videoni yuboradigan bot yaratdim. Uni **Cloudflare Workers**’ga joyladim. Har bir kod va unga mos Telegram video identifikatorini **Workers KV**’da saqlayman. Xato kod kiritish urinishlarini chekladim va administrator uchun barcha obunachilarga xabar yuborish funksiyasini qo‘shdim.
+
+### Texnik ko‘nikmalar
 
 - **Tarmoqlar** — IP manzillash, marshrutizator va kommutatorlarni sozlash, Wireshark
 - **Dasturlash** — Dart, Flutter, JavaScript, Python, C++, C#
