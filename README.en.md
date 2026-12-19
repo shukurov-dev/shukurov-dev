@@ -2,38 +2,36 @@
 
 [🇺🇿 O‘zbekcha](https://github.com/shukurov-dev) · **🇬🇧 English**
 
-**Computer networking · IT support · Flutter development**
+## Network administration and IT support
 
-I’m a computer engineering graduate from Tashkent University of Information Technologies. I enjoy tracing connectivity problems and building small tools that make everyday tasks easier.
+I’m Rustam Shukurov, a computer engineering graduate of Tashkent University of Information Technologies. I troubleshoot network connections, configure computers and automate repetitive tasks. I also build mobile apps with Flutter and Dart.
 
-## What I’ve built
+### Telegram bot for video delivery
 
-**Telegram video bot** · JavaScript, Cloudflare Workers, Workers KV
+When a user sends a code, the bot finds and sends the matching video. Administrators can send a message to all subscribers at once. I added a limit on repeated attempts to enter an incorrect code.
 
-Users enter a code to receive a video. I built an admin panel for broadcasting messages and added a limit on incorrect attempts. The bot runs on Cloudflare Workers and uses KV to look up videos by code.
+I wrote the bot in **JavaScript** and deployed it on **Cloudflare Workers**. I store the codes and their corresponding video IDs in **Workers KV**.
 
-## Hands-on experience
+### Internships
 
-| Role | Organization | Dates |
-| --- | --- | --- |
-| IT Intern | IT TIME AKADEMIYA, Tashkent | Feb – Apr 2026 |
-| Network Administration Intern | Uztelecom, Samarkand | Jul – Aug 2025 |
+| Organization and dates | My responsibilities |
+| --- | --- |
+| **IT TIME AKADEMIYA** · Tashkent<br>February–April 2026 | As an IT intern, I configured computers and diagnosed software issues. |
+| **Uztelecom** · Samarkand<br>July–August 2025 | As a network administration intern, I helped configure the network and diagnose connectivity issues. |
 
-At IT TIME AKADEMIYA, I practiced configuring computers and troubleshooting software issues. At Uztelecom, I worked on network setup and diagnosing connectivity problems.
-
-## Skills
+### Technical skills
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flutter/flutter-original.svg" width="32" height="32" alt="flutter"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dart/dart-original.svg" width="32" height="32" alt="dart"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="32" height="32" alt="javascript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="32" height="32" alt="python"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" width="32" height="32" alt="C++"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" width="32" height="32" alt="C#"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" width="32" height="32" alt="mysql"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="postgresql"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="32" height="32" alt="git"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" width="32" height="32" alt="figma">
 
 - **Networking** — IP addressing, router and switch configuration, Wireshark
-- **Development** — Dart, Flutter, JavaScript, Python, C++, C#
-- **Version control** — Git and GitHub
-- **Databases** — MySQL and PostgreSQL
-- **Multimedia** — Unity and Figma
+- **Programming** — Dart, Flutter, JavaScript, Python, C++, C#
+- **Databases** — MySQL, PostgreSQL
+- **Version control** — Git, GitHub
+- **Multimedia and design** — Unity, Figma
 
-## Education
+### Education
 
 **Tashkent University of Information Technologies named after Muhammad al-Khwarizmi**  
-Bachelor’s degree in Computer Engineering, specializing in Multimedia Technologies · 2022–2026
+Faculty of Computer Engineering, Multimedia Technologies · Bachelor’s degree · 2022–2026
 
 Network Administration course · April 2025
